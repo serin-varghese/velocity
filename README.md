@@ -1,4 +1,4 @@
-# Databricks Agent Pipeline
+# 🚀 Velocity - Databricks Agent Pipeline
 
 A sophisticated multi-agent orchestration system built on Databricks, designed to automate product scaling, maintenance, customer engagement, and feedback management.
 
@@ -8,16 +8,16 @@ This system implements a 5-agent pipeline that works together to streamline prod
 
 ### Agents
 
-1. **Scaling Agent** - Decides releases, identifies contribution opportunities, manages platform extensions
-2. **Maintenance Agent** - Creates step-by-step guides, validates task clarity, runs rigorous tests
-3. **LinkedIn Post Creator Agent** - Generates content with customizable tone, length, and professionalism
-4. **Builder Agent** - Integrates with existing repos and tracks changes on main branch (non-automated)
-5. **Customer & Feedback Expert Agent** - Identifies target customers, collects feedback, coordinates with other agents
+1. **📈 Scaling Agent** - Decides releases, identifies contribution opportunities, manages platform extensions
+2. **🔧 Maintenance Agent** - Creates step-by-step guides, validates task clarity, runs rigorous tests
+3. **💼 LinkedIn Post Creator Agent** - Generates content with customizable tone, length, and professionalism
+4. **🏗️ Builder Agent** - Integrates with existing repos and tracks changes on main branch (non-automated)
+5. **👥 Customer & Feedback Expert Agent** - Identifies target customers, collects feedback, coordinates with other agents
 
 ## 📁 Project Structure
 
 ```
-databricks-agent-pipeline/
+velocity/
 ├── src/
 │   ├── agents/              # Individual agent implementations
 │   │   ├── scaling_agent.py
@@ -89,7 +89,7 @@ databricks-agent-pipeline/
 
 ## 📋 Agent Details
 
-### 1. Scaling Agent
+### 1. 📈 Scaling Agent
 **Responsibilities:**
 - Evaluate product maturity and readiness for release
 - Identify contribution opportunities (co-development, partnerships)
@@ -99,7 +99,7 @@ databricks-agent-pipeline/
 **Input:** Release readiness metrics, feature completion status
 **Output:** Release decisions, extension proposals, contribution opportunities
 
-### 2. Maintenance Agent
+### 2. 🔧 Maintenance Agent
 **Responsibilities:**
 - Create comprehensive step-by-step maintenance guides
 - Validate task clarity and completeness
@@ -109,7 +109,7 @@ databricks-agent-pipeline/
 **Input:** Maintenance tasks, test cases, documentation requests
 **Output:** Clear guides, test reports, task validation results
 
-### 3. LinkedIn Post Creator Agent
+### 3. 💼 LinkedIn Post Creator Agent
 **Responsibilities:**
 - Generate engaging LinkedIn content
 - Customize tone (professional/friendly)
@@ -124,7 +124,7 @@ databricks-agent-pipeline/
 **Input:** Product updates, metrics, announcements
 **Output:** Ready-to-post LinkedIn content
 
-### 4. Builder Agent
+### 4. 🏗️ Builder Agent
 **Responsibilities:**
 - Track changes on main branch (manual trigger or webhook)
 - Integrate with existing repository
@@ -134,7 +134,7 @@ databricks-agent-pipeline/
 **Integration:** GitHub webhook on main branch push
 **Output:** Change logs, release notes, integration signals
 
-### 5. Customer & Feedback Expert Agent
+### 5. 👥 Customer & Feedback Expert Agent
 **Responsibilities:**
 - Identify and segment target customer base
 - Collect and analyze customer feedback
@@ -147,20 +147,20 @@ databricks-agent-pipeline/
 ## 🔄 Workflow
 
 ```
-GitHub Push (Builder)
+🔗 GitHub Push (Builder)
     ↓
-Feedback Agent → Scaling Agent
+👥 Feedback Agent → 📈 Scaling Agent
     ↓
-Maintenance Agent (tests & guides)
+🔧 Maintenance Agent (tests & guides)
     ↓
-LinkedIn Agent (announcement)
+💼 LinkedIn Agent (announcement)
     ↓
-Customer Feedback Loop
+🔁 Customer Feedback Loop
 ```
 
 ## 🛠️ Development
 
-### Running Tests
+### ✅ Running Tests
 
 ```bash
 # Run all tests
@@ -173,7 +173,7 @@ pytest --cov=src
 pytest tests/test_agents/test_scaling_agent.py -v
 ```
 
-### Code Quality
+### 🎨 Code Quality
 
 ```bash
 # Format code
@@ -189,7 +189,7 @@ mypy src/
 isort src/ tests/
 ```
 
-### Running the Pipeline
+### ▶️ Running the Pipeline
 
 ```bash
 # Interactive pipeline execution
@@ -206,7 +206,7 @@ python -m src.orchestration.orchestrator --config=config.yaml
 - [Deployment Guide](docs/DEPLOYMENT.md) - Production deployment instructions
 - [API Reference](docs/API.md) - Complete API documentation
 
-## 🔐 Configuration
+## � Configuration
 
 See `.env.example` for all available configuration options:
 
@@ -233,11 +233,11 @@ FEEDBACK_API_ENDPOINT=https://api.example.com
 3. Ensure all tests pass and code is formatted
 4. Submit a pull request
 
-## 📝 License
+## � License
 
 MIT License - see LICENSE file for details
 
-## 🙋 Support
+## � Support
 
 For issues, questions, or suggestions:
 - Open an issue on GitHub
